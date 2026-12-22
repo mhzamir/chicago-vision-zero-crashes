@@ -1,0 +1,7 @@
+lighting_condition,crashes,ksi_crashes,fatalities,ksi_rate_pct,fatalities_per_1000_crashes
+DARKNESS,38311,778,79,2.03,2.06
+"DARKNESS, LIGHTED ROAD",189565,5278,551,2.78,2.91
+DAWN,14243,341,14,2.39,0.98
+DAYLIGHT,539168,8747,364,1.62,0.68
+DUSK,23613,471,30,1.99,1.27
+UNKNOWN,42171,177,7,0.42,0.17
